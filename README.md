@@ -1,4 +1,4 @@
-# 🤖 PureCode AI Builder
+# 🤖 PureCode AI Builder — Lovable Clone
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-green?logo=fastapi&logoColor=white)
