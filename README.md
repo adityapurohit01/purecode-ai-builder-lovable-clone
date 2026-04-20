@@ -1,8 +1,14 @@
-# 🤖 Lovable Clone — AI Website Builder
+# 🤖 PureCode AI Builder
 
-> An AI-powered web app that takes a description like _"Build a pizza restaurant landing page"_ and generates a complete, working React website with live preview — just like [Lovable.dev](https://lovable.dev).
+![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-green?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
+![NVIDIA NIM](https://img.shields.io/badge/NVIDIA%20NIM-nemotron--3--super-76B900?logo=nvidia&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+![Tests](https://img.shields.io/badge/Tests-34%20passing-brightgreen)
 
-Built with **Python + FastAPI + React**. No LangChain. Every line is readable.
+> An AI-powered website builder for PureCode — type a description, get a complete working React app with live preview. Built like [Lovable.dev](https://lovable.dev), engineered from scratch in pure Python.
+
 
 ---
 

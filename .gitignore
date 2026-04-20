@@ -24,3 +24,7 @@ dist/
 # OS
 .DS_Store
 Thumbs.db
+
+# Local diff and patch files (not for GitHub)
+*.diff
+patches/
