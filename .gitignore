@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+venv/
+.venv/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Generated projects (keep only the manager, not user-built apps)
+sandbox/*/
+
+# Node (inside sandbox projects)
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
